@@ -2,12 +2,21 @@
 
 ## Project Summary
 - **Project**: Black Mason E-Commerce (React + Vite + Redux Toolkit + Spring Boot)
-- **Last Updated**: 2026-11-04 15:40 IST
-- **Status**: Active Development — Product Table Alignment, Discount % Architecture, Seller Update/Delete Modal, and Security Cleanup
+- **Last Updated**: 2026-12-28 14:36 IST
+- **Status**: Active Development — Product Table Alignment, Discount % Architecture, Seller Update/Delete Modal, Security Cleanup, and Root README Documentation
 
 ---
 
 ## Completed Milestones & Features
+
+- [x] **Updated `.gitignore` Rules ([`.gitignore`](file:///c:/Work/Projects/Black%20Mason/.gitignore), [`Frontend/.gitignore`](file:///c:/Work/Projects/Black%20Mason/Frontend/.gitignore))**:
+  - Added `.env`, `.env.*`, and `!.env.example` so environment variable files are excluded from Git tracking.
+- [x] **Minor Fix — Stray Character in [`App.tsx`](file:///c:/Work/Projects/Black%20Mason/Frontend/src/App.tsx#L60)**:
+  - Removed the stray `4` after `<Routes>` in `Frontend/src/App.tsx`.
+- [x] **Root README Documentation ([`README.md`](file:///c:/Work/Projects/Black%20Mason/README.md))**:
+  - Created a comprehensive project README modeled on the `workflare-hrms` layout with centered hero, Shields.io badges, anchor links, collapsible FAQ, and footer.
+  - Focused primarily on the **Frontend** (`Frontend/`) architecture, tech stack, directory tree, portals & routes, and all 15 Redux Toolkit slices, while documenting the **Backend** (`ecomm/ecomm/`) Spring Boot REST controllers, package layout, and JWT security flow.
+  - Verification: Documentation-only change (no code/build impact).
 
 - [x] **Git Repository & Remote Push**:
   - Initialized git tracking and configured remote `git@github.com:Gurmeet-GSK/ecomm.git`.

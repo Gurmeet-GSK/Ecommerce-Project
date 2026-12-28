@@ -17,6 +17,11 @@ Frontend/dist/
 dist-ssr
 *.local
 
+# Environment variables
+.env
+.env.*
+!.env.example
+
 # Vite cache
 .vite/
 Frontend/.vite/
