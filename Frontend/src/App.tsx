@@ -57,7 +57,7 @@ function App() {
     <ThemeProvider theme={customTheme}>
       <div className="p-0">
         <Navbar />
-        <Routes>
+        <Routes>4
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Auth />} />
           
